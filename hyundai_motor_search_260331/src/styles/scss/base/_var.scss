@@ -1,0 +1,67 @@
+// =============================================================================
+// COLOR
+// =============================================================================
+
+// PRIMARY COLOR
+$cl-black: #000;
+$cl-white: #FFF;
+$cl-primary: #3F54C3;
+
+// GRAY
+$cl-gr-1: #141414;
+$cl-gr-2: #3C3C3C;
+$cl-gr-3: #707884;
+$cl-gr-4: #8C8C8C;
+$cl-gr-5: #8C8C8C;
+$cl-gr-6: #A9A9A9;
+$cl-border: #D2D2D2;
+
+// OTHER COLOR
+$cl-red: #E81A1A;
+$cl-red-light: #FF4B4B;
+$cl-blue: #2073EF;
+$cl-blue-light: #0E82DB;
+$cl-yellow: #E58B04;
+
+
+// =============================================================================
+// MARGIN & PADDING
+// =============================================================================
+
+$spaceamounts: (-20, 0, 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44, 48, 52, 56, 60);
+
+@each $space in $spaceamounts {
+    //All around Margin
+    .m-#{$space} {
+        margin: #{$space}px!important;
+    }
+    //Margin
+    .ml-#{$space} {
+        margin-left: #{$space}px!important;
+    }
+    .mr-#{$space} {
+        margin-right: #{$space}px!important;
+    }
+    .mt-#{$space} {
+        margin-top: #{$space}px!important;
+    }
+    .mb-#{$space} {
+        margin-bottom: #{$space}px!important;
+    }
+
+    //All around Padding
+    .p-#{$space} {
+        padding: #{$space}px;
+    }
+    //Padding
+    .pl-#{$space} {
+        padding-left: #{$space}px!important;
+    }
+    .pr-#{$space} {
+        padding-right: #{$space}px!important;
+    }
+    .pt-#{$space} {
+        padding-top: #{$space}px!important;
+    }
+}
+

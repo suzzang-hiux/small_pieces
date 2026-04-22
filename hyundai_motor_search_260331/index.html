@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>검색결과</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <link rel="stylesheet" type="text/css" href="./src/styles/css/style.css" />
+</head>
+<body>
+    <!-- CONTENTS -->
+    <header class="header">
+        <h1 class="hidden">검색결과</h1>
+        <div class="inner">
+            <a href="javascript:;" class="prev-btn">뒤로 가기</a>
+            <div class="input-container">
+                <div class="input-box">
+                    <input type="text" class="common-input" placeholder="검색어를 입력해주세요" value="테슬라" />
+                    <div class="btn-wrap">
+                        <button type="button" class="del-btn">내용 지우기</button>
+                        <button type="button" class="search-btn">검색하기</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main class="container">
+        <section class="container-box">
+            <h2 class="box-tit">‘테슬라’ 포함 메뉴 <span>39</span></h2>
+            <ul class="search-menu-list">
+                <li>
+                    <div>
+                        <p class="body-txt-1"><span>테슬라</span> 업무 안내</p>
+                        <span class="body-txt-3">온라인 지점 > 부가서비스 > 서비스 이용안내</span>
+                    </div>
+                    <a href="javascript:;" class="txt-btn link">이동</a>
+                </li>
+                <li>
+                    <div>
+                        <p class="body-txt-1"><span>테슬라</span> 담보대출</p>
+                        <span class="body-txt-3">뱅킹/청약/대출 > 신용/대출 > 약정/신청</span>
+                    </div>
+                    <a href="javascript:;" class="txt-btn link">이동</a>
+                </li>
+                <li>
+                    <div>
+                        <p class="body-txt-1"><span>테슬라</span> 업무 안내</p>
+                        <span class="body-txt-3">뱅킹/청약/대출 > 신용/대출</span>
+                    </div>
+                    <a href="javascript:;" class="txt-btn link">이동</a>
+                </li>
+            </ul>
+            <div class="btn-wrap mt-32">
+                <button type="button" class="btn more">
+                    <span>더보기(1,000개)</span>
+                </button>
+            </div>
+        </section>
+        <section class="container-box">
+            <div class="stock-title-box up"> <!-- 급락 case에는 'down' 클래스 -->
+                <a href="javascript:;" class="flex-row">
+                    <h2 class="box-tit">테슬라</h2>
+                    <span class="label">급등 2위</span>
+                </a>
+                <div class="stock-info">
+                    <h3 class="now">434.2100</h3>
+                    <p class="state">8.1400 (1.91%)</p>
+                    <div class="graph"></div>
+                </div>
+                <button type="button" class="fav-btn">즐겨찾기</button>
+            </div>
+            <div class="common-tab">
+                <div class="tab-btns">
+                    <ul class="swiper-wrapper">
+                        <li class="swiper-slide on">
+                            <a href="javascript:;">국내ETF</a>
+                        </li>
+                        <li class="swiper-slide">
+                            <a href="javascript:;">해외ETF</a>
+                        </li>
+                        <li class="swiper-slide">
+                            <a href="javascript:;">국내ETN</a>
+                        </li>
+                        <li class="swiper-slide">
+                            <a href="javascript:;">해외ETN</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="tab-content">
+                    <ul class="search-stock-list">
+                        <li>
+                            <a href="javascript:;">
+                                <p class="body-txt-1">ACE <span>테슬라</span>밸류체인 액티브</p>
+                                <div class="now-info">
+                                    <strong class="price">20,100</strong>
+                                    <p class="state down">270.00 (2.59%)</p>
+                                </div>
+                            </a>
+                            <button type="button" class="fav-btn">즐겨찾기</button>
+                        </li>
+                        <li>
+                            <a href="javascript:;">
+                                <p class="body-txt-1">RISE <span>테슬라</span> 고정테크 100</p>
+                                <div class="now-info">
+                                    <strong class="price">15,290</strong>
+                                    <p class="state up">105.00 (1.09%)</p>
+                                </div>
+                            </a>
+                            <button type="button" class="fav-btn on">즐겨찾기</button>
+                        </li>
+                        <li>
+                            <a href="javascript:;">
+                                <p class="body-txt-1">KODEX <span>테슬라</span>커버드콜채권 혼합액티브</p>
+                                <div class="now-info">
+                                    <strong class="price">9,120</strong>
+                                    <p class="state down">105.00 (1.74%)</p>
+                                </div>
+                            </a>
+                            <button type="button" class="fav-btn">즐겨찾기</button>
+                        </li>
+                    </ul>
+                    <div class="btn-wrap mt-32">
+                        <button type="button" class="btn more">
+                            <span>더보기(1,000개)</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="container-box">
+            <h2 class="box-tit">‘테슬라’ 포함 테마 <span>9</span></h2>
+            <div class="common-tab">
+                <div class="tab-btns">
+                    <ul class="swiper-wrapper">
+                        <li class="swiper-slide on">
+                            <a href="javascript:;">테슬라 (반도체)</a>
+                        </li>
+                        <li class="swiper-slide">
+                            <a href="javascript:;">테슬라 (5G)</a>
+                        </li>
+                        <li class="swiper-slide">
+                            <a href="javascript:;">테슬라 (온디바이스 AI)</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="tab-content">
+                    <ul class="search-stock-list">
+                        <li>
+                            <a href="javascript:;">
+                                <p class="body-txt-1">SK하이닉스</p>
+                                <div class="now-info">
+                                    <strong class="price">20,100</strong>
+                                    <p class="state down">270.00 (2.59%)</p>
+                                </div>
+                            </a>
+                            <button type="button" class="fav-btn on">즐겨찾기</button>
+                        </li>
+                        <li>
+                            <a href="javascript:;">
+                                <p class="body-txt-1">DB하이텍</p>
+                                <div class="now-info">
+                                    <strong class="price">15,290</strong>
+                                    <p class="state up">105.00 (1.09%)</p>
+                                </div>
+                            </a>
+                            <button type="button" class="fav-btn">즐겨찾기</button>
+                        </li>
+                        <li>
+                            <a href="javascript:;">
+                                <p class="body-txt-1">삼성전자</p>
+                                <div class="now-info">
+                                    <strong class="price">9,120</strong>
+                                    <p class="state down">105.00 (1.74%)</p>
+                                </div>
+                            </a>
+                            <button type="button" class="fav-btn">즐겨찾기</button>
+                        </li>
+                    </ul>
+                    <div class="btn-wrap mt-32">
+                        <button type="button" class="btn more">
+                            <span>더보기(1,000개)</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="container-box">
+            <div class="common-tab type-twin change-cnt">
+                <div class="tab-btns">
+                    <ul class="swiper-wrapper">
+                        <li class="swiper-slide on">
+                            <a href="javascript:;">뉴스</a>
+                        </li>
+                        <li class="swiper-slide">
+                            <a href="javascript:;">공시</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="tab-content">
+                    <ul class="search-news-list">
+                        <li>
+                            <a href="javascript:;">
+                                <div class="txt-box">
+                                    <div class="flex-row sb">
+                                        <div class="data-box">
+                                            <p class="body-txt-2">연합인포</p>
+                                            <p class="body-txt-2">2025.12.20 13:00</p>
+                                        </div>
+                                        <span class="ai-label good">AI긍정</span>
+                                    </div>
+                                    <strong class="title"><span>테슬라</span> (TSLA) 3분기 실적: 옵션 시장에서는 7.25%의 변동성을 예상하고 있다</strong>
+                                </div>
+                                <div class="flex-row wrap">
+                                    <p class="gray-label up">TSLW <span>4.45%</span></p>
+                                    <p class="gray-label up">MSFT <span>4.45%</span></p>
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="javascript:;">
+                                <div class="img-box">
+                                    <img src="./src/images/image/news_sample.png" alt="Tesla (TSLA) 3분기 실적: 옵션 시장에서는 7.25%의 변동성을 예상하고 있다">
+                                </div>
+                                <div class="txt-box">
+                                    <div class="flex-row sb">
+                                        <div class="data-box">
+                                            <p class="body-txt-2">연합인포</p>
+                                            <p class="body-txt-2">2025.12.20 13:00</p>
+                                        </div>
+                                        <span class="ai-label bad">AI부정</span>
+                                    </div>
+                                    <strong class="title"><span>테슬라</span> (TSLA) 3분기 실적: 옵션 시장에서는 7.25%의 변동성을 예상하고 있다. 오는 (수)에 Tesla (TSLA)의 3분기 실적이 발표될 예정인 가운데, 월가는 급격한 주가 변동에 대비하고 있다.</strong>
+                                </div>
+                                <div class="flex-row wrap">
+                                    <p class="gray-label down">TSLQ <span>7.13%</span></p>
+                                    <p class="gray-label keep">MSFT <span>0.00%</span></p>
+                                    <p class="gray-label up">TSLW <span>4.45%</span></p>
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="javascript:;">
+                                <div class="img-box">
+                                    <img src="./src/images/image/news_sample_2.png" alt="美주식 선물, 테슬라(TSLA) 실적 대기·중요 인플레이션 지표 대기 속 상승">
+                                </div>
+                                <div class="txt-box">
+                                    <div class="flex-row sb">
+                                        <div class="data-box">
+                                            <p class="body-txt-2">연합인포</p>
+                                            <p class="body-txt-2">2025.12.20 13:00</p>
+                                        </div>
+                                        <span class="ai-label good">AI긍정</span>
+                                    </div>
+                                    <strong class="title">美주식 선물, <span>테슬라</span>(TSLA) 실적 대기·중요 인플레이션 지표 대기 속 상승</strong>
+                                </div>
+                                <div class="flex-row wrap">
+                                    <p class="gray-label up">TSLW <span>4.45%</span></p>
+                                </div>
+                            </a>
+                        </li>
+                    </ul>
+                    <div class="btn-wrap mt-32">
+                        <button type="button" class="btn more">
+                            <span>더보기(1,000개)</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="tab-content" style="display: none;">
+                    <ul class="search-research-list">
+                        <li>
+                            <a href="javascript:;">
+                                <p class="title"><span>테슬라</span> 주주제안 마감일</p>
+                                <p class="inner-txt">보드는 2025년 9월에 이사 및 임원의 손해배상 계약을 업데이트된 형태로 승인했고, 동사는 이를 체결했다.</p>
+                                <div class="flex-row">
+                                    <p class="body-txt-2">연합인포</p>
+                                    <p class="body-txt-2">2025.12.20 13:00</p>
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="javascript:;">
+                                <p class="title"><span>테슬라</span>(TSLA)의 2025년 CEO 임시 주식 보상 공지</p>
+                                <p class="inner-txt">보드는 2025년 9월에 이사 및 임원의 손해배상 계약을 업데이트된 형태로 승인했고, 동사는 이를 체결했다.</p>
+                                <div class="flex-row">
+                                    <p class="body-txt-2">연합인포</p>
+                                    <p class="body-txt-2">2025.12.20 13:00</p>
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="javascript:;">
+                                <p class="title"><span>테슬라</span> 주주제안 마감일</p>
+                                <p class="inner-txt">보드는 2025년 9월에 이사 및 임원의 손해배상 계약을 업데이트된 형태로 승인했고, 동사는 이를 체결했다.</p>
+                                <div class="flex-row">
+                                    <p class="body-txt-2">연합인포</p>
+                                    <p class="body-txt-2">2025.12.20 13:00</p>
+                                </div>
+                            </a>
+                        </li>
+                    </ul>
+                    <div class="btn-wrap mt-32"> 
+                        <button type="button" class="btn more">
+                            <span>더보기(1,000개)</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="container-box">
+            <h2 class="box-tit">‘테슬라’ 포함 ETF <span>236</span></h2>
+            <div class="common-tab change-cnt">
+                <div class="tab-btns">
+                    <ul class="swiper-wrapper">
+                        <li class="swiper-slide on">
+                            <a href="javascript:;">ETF</a>
+                        </li>
+                        <li class="swiper-slide">
+                            <a href="javascript:;">펀드</a>
+                        </li>
+                        <li class="swiper-slide">
+                            <a href="javascript:;">ELS/DLS</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="tab-content">
+                    <ul class="search-stock-list">
+                        <li>
+                            <a href="javascript:;">
+                                <p class="body-txt-1">TIGER <span>테슬라</span>채권혼합Fn</p>
+                                <div class="now-info">
+                                    <strong class="price">15,290</strong>
+                                    <p class="specific">비중 <span>29.04%</span></p>
+                                </div>
+                            </a>
+                            <button type="button" class="fav-btn">즐겨찾기</button>
+                        </li>
+                        <li>
+                            <a href="javascript:;">
+                                <p class="body-txt-1">KODEX <span>테슬라</span>밸류체인Fact Set</p>
+                                <div class="now-info">
+                                    <strong class="price">15,290</strong>
+                                    <p class="specific">비중 <span>29.04%</span></p>
+                                </div>
+                            </a>
+                            <button type="button" class="fav-btn">즐겨찾기</button>
+                        </li>
+                        <li>
+                            <a href="javascript:;">
+                                <p class="body-txt-1">에셋플러스 글로벌플랫폼액티브</p>
+                                <div class="now-info">
+                                    <strong class="price">9,120</strong>
+                                    <p class="specific">비중 <span>29.04%</span></p>
+                                </div>
+                            </a>
+                            <button type="button" class="fav-btn">즐겨찾기</button>
+                        </li>
+                    </ul>
+                    <div class="btn-wrap mt-32">
+                        <button type="button" class="btn more">
+                            <span>더보기(1,000개)</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="tab-content" style="display: none;">
+                    <ul class="search-stock-list">
+                        <li>
+                            <a href="javascript:;">
+                                <div class="fund-info">
+                                    <div class="flex-row">
+                                        <span class="label red">매우높은위험</span>
+                                        <span class="label gray">해외주식형</span>
+                                    </div>
+                                    <p class="body-txt-1">미국대표성장주증권자투자신탁(주식)(H)C-퇴직e</p>
+                                </div>
+                                <div class="now-info">
+                                    <strong class="percent">15.57%</strong>
+                                    <div class="specific">비중 <span>28.95%</span></div>
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="javascript:;">
+                                <div class="fund-info">
+                                    <div class="flex-row">
+                                        <span class="label yellow">다소높은위험</span>
+                                        <span class="label gray">해외주식형</span>
+                                    </div>
+                                    <p class="body-txt-1">미국대표성장주증권자투자신탁(주식)(H)A</p>
+                                </div>
+                                <div class="now-info">
+                                    <strong class="percent">15.57%</strong>
+                                    <div class="specific">비중 <span>28.95%</span></div>
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="javascript:;">
+                                <div class="fund-info">
+                                    <div class="flex-row">
+                                        <span class="label blue">낮은위험</span>
+                                        <span class="label gray">해외주식형</span>
+                                    </div>
+                                    <p class="body-txt-1">미국대표성장주증권자투자신탁(주식)(H)C-F</p>
+                                </div>
+                                <div class="now-info">
+                                    <strong class="percent">32.84%</strong>
+                                    <div class="specific">비중 <span>27.95%</span></div>
+                                </div>
+                            </a>
+                        </li>
+                    </ul>
+                    <div class="btn-wrap mt-32">
+                        <button type="button" class="btn more">
+                            <span>더보기(1,000개)</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="tab-content" style="display: none;">
+                    <ul class="search-stock-list">
+                        <li>
+                            <a href="javascript:;">
+                                <div class="fund-info">
+                                    <div class="flex-row">
+                                        <span class="label red">매우높은위험</span>
+                                        <span class="label red-bg">고난도</span>
+                                        <span class="label gray">해외주식형</span>
+                                    </div>
+                                    <p class="body-txt-1">현대차증권 ELS 2699호</p>
+                                </div>
+                                <div class="now-info">
+                                    <strong class="percent">31.05%</strong>
+                                    <div class="specific">비중 <span>4.21%</span></div>
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="javascript:;">
+                                <div class="fund-info">
+                                    <div class="flex-row">
+                                        <span class="label red">매우높은위험</span>
+                                        <span class="label red-bg">고난도</span>
+                                        <span class="label gray">해외주식형</span>
+                                    </div>
+                                    <p class="body-txt-1">현대차증권 ELS 2699호</p>
+                                </div>
+                                <div class="now-info">
+                                    <strong class="percent">20.20%</strong>
+                                    <div class="specific">비중 <span>28.95%</span></div>
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="javascript:;">
+                                <div class="fund-info">
+                                    <div class="flex-row">
+                                        <span class="label red">매우높은위험</span>
+                                        <span class="label red-bg">고난도</span>
+                                        <span class="label gray">해외주식형</span>
+                                    </div>
+                                    <p class="body-txt-1">현대차증권 ELS 2699호</p>
+                                </div>
+                                <div class="now-info">
+                                    <strong class="percent">20.20%</strong>
+                                    <div class="specific">비중 <span>28.95%</span></div>
+                                </div>
+                            </a>
+                        </li>
+                    </ul>
+                    <div class="btn-wrap mt-32">
+                        <button type="button" class="btn more">
+                            <span>더보기(1,000개)</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="container-box">
+            <h2 class="box-tit">리서치</h2>
+            <ul class="search-research-list">
+                <li>
+                    <a href="javascript:;">
+                        <p class="body-txt-1"><span>테슬라</span> (TSLA US/매도) | 제한적 모멘텀</p>
+                        <div class="flex-row">
+                            <p class="category red">기업</p>
+                            <p class="body-txt-2">2022.07.27 10:27</p>
+                            <p class="body-txt-2">리서치센터</p>
+                        </div>
+                    </a>
+                </li>
+                <li>
+                    <a href="javascript:;">
+                        <p class="body-txt-1"><span>테슬라</span> (TSLA US/매도) | 제한적 모멘텀</p>
+                        <div class="flex-row">
+                            <p class="category blue">산업</p>
+                            <p class="body-txt-2">2022.07.27 10:27</p>
+                            <p class="body-txt-2">리서치센터</p>
+                        </div>
+                    </a>
+                </li>
+                <li>
+                    <a href="javascript:;">
+                        <p class="body-txt-1">뉴욕 증시, 상승 전환…미중 정상회담 확정에 기대감 확대, 반도체•기술주•양자컴퓨터 일제히 급등하며 투자심리 강화 [이완수의 출근길 글로벌마켓 핫이슈]</p>
+                        <div class="flex-row">
+                            <p class="category yellow">해외주식 보고서</p>
+                            <p class="body-txt-2">2022.07.27 10:27</p>
+                            <p class="body-txt-2">리서치센터</p>
+                        </div>
+                    </a>
+                </li>
+            </ul>
+            <div class="btn-wrap mt-32">
+                <button type="button" class="btn more">
+                    <span>더보기(1,000개)</span>
+                </button>
+            </div>
+        </section>
+        <section class="container-box">
+            <h2 class="box-tit">이벤트</h2>
+            <ul class="search-event-list">
+                <li>
+                    <a href="javascript:;" style="background-color: #FBF9EC;">
+                        <div class="txt-box">
+                            <label class="label red">D-999</label>
+                            <strong class="tit">테슬라 관련 ETF 매매하고 CJ상품권 받으세요</strong>
+                            <p class="body-txt-3">2022.07.27 ~ 2022.08.31</p>
+                        </div>
+                        <div class="img-box">
+                            <img src="./src/images/image/img_event_1.png" alt="테슬라 관련 ETF 매매하고 CJ상품권 받으세요">
+                        </div>
+                    </a>
+                </li>
+                <li>
+                    <a href="javascript:;" style="background-color: #ECF2FB;">
+                        <div class="txt-box">
+                            <label class="label red">D-999</label>
+                            <strong class="tit">해외주식 투자하고 테슬라 100주 받자</strong>
+                            <p class="body-txt-3">2022.07.27 ~ 2022.08.31</p>
+                        </div>
+                        <div class="img-box">
+                            <img src="./src/images/image/img_event_2.png" alt="테슬라 관련 ETF 매매하고 CJ상품권 받으세요">
+                        </div>
+                    </a>
+                </li>
+                <li>
+                    <a href="javascript:;" style="background-color: #EEECFB;">
+                        <div class="txt-box">
+                            <label class="label red">D-999</label>
+                            <strong class="tit">너도 받고 나도 받고 더허브 친구초대 이벤트</strong>
+                            <p class="body-txt-3">2022.07.27 ~ 2022.08.31</p>
+                        </div>
+                        <div class="img-box">
+                            <img src="./src/images/image/img_event_3.png" alt="테슬라 관련 ETF 매매하고 CJ상품권 받으세요">
+                        </div>
+                    </a>
+                </li>
+            </ul>
+            <div class="btn-wrap mt-32">
+                <button type="button" class="btn more">
+                    <span>더보기(1,000개)</span>
+                </button>
+            </div>
+        </section>
+        <section class="container-box">
+            <h2 class="box-tit">공지사항</h2>
+            <ul class="search-noti-list">
+                <li>
+                    <a href="javascript:;">
+                        <p class="body-txt-1"><span>테슬라</span> 액면분할 권리 발생에 따른 소수점 거래로 구매</p>
+                        <p class="body-txt-2 mt-4">2025.10.01</p>
+                    </a>
+                </li>
+                <li>
+                    <a href="javascript:;">
+                        <p class="body-txt-1">[미국주식] <span>테슬라</span>(TSLA) 종목 - 의결권 행사안내</p>
+                        <p class="body-txt-2 mt-4">2025.10.01</p>
+                    </a>
+                </li>
+                <li>
+                    <a href="javascript:;">
+                        <p class="body-txt-1">[미국] <span>테슬라</span> 2배 추종 ETF(TSLT) 거래소 변경 안내</p>
+                        <p class="body-txt-2 mt-4">2025.10.01</p>
+                    </a>
+                </li>
+            </ul>
+            <div class="btn-wrap mt-32">
+                <button type="button" class="btn more">
+                    <span>더보기(1,000개)</span>
+                </button>
+            </div>
+        </section>
+        <section class="container-box">
+            <h2 class="box-tit">종목일정</h2>
+            <ul class="search-noti-list">
+                <li>
+                    <a href="javascript:;">
+                        <p class="body-txt-1"><span>테슬라</span> 주주제안 마감일</p>
+                        <p class="body-txt-2 mt-4">2025.10.01</p>
+                    </a>
+                </li>
+                <li>
+                    <a href="javascript:;">
+                        <p class="body-txt-1"><span>테슬라</span> 신임이사 및 보상</p>
+                        <p class="body-txt-2 mt-4">2025.10.01</p>
+                    </a>
+                </li>
+                <li>
+                    <a href="javascript:;">
+                        <p class="body-txt-1"><span>테슬라</span> 2025년 3월 실적발표</p>
+                        <p class="body-txt-2 mt-4">2025.10.01</p>
+                    </a>
+                </li>
+            </ul>
+            <div class="btn-wrap mt-32">
+                <button type="button" class="btn more">
+                    <span>더보기(1,000개)</span>
+                </button>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <button type="button" class="all-menu">
+            <span>메뉴</span>
+        </button>
+        <nav class="footer-swiper">
+            <ul class="swiper-wrapper">
+                <li class="swiper-slide">
+                    <a href="javascript:;">홈</a>
+                </li>
+                <li class="swiper-slide">
+                    <a href="javascript:;">관심<br />종목</a>
+                </li>
+                <li class="swiper-slide">
+                    <a href="javascript:;">주식<br />현재가</a>
+                </li>
+                <li class="swiper-slide">
+                    <a href="javascript:;">주식<br />주문</a>
+                </li>
+                <li class="swiper-slide">
+                    <a href="javascript:;">실시간<br />주식잔고</a>
+                </li>
+            </ul>
+        </nav>
+        <button type="button" class="onoff on">
+            <span>지수</span>
+        </button>
+    </footer>
+    <!-- // CONTENTS -->
+
+    <!-- SCRIPT -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', ()=> {
+            // --------------- SWIPER ---------------
+            const initSwiper = () => {
+                document.querySelectorAll('.tab-btns').forEach(function(el) {
+                    new Swiper(el, {
+                        slidesPerView: "auto",
+                        spaceBetween: 8,
+                        speed: 400,
+                    })
+                })
+                new Swiper('.footer-swiper', {
+                    slidesPerView: "auto",
+                    speed: 400,
+                });
+            }
+
+            // --------------- TAB ---------------
+            const tabClickHandler = (e) => {
+                const $link = e.target.closest('.tab-btns .swiper-slide a');
+                if (!$link) return;
+
+                const $slide = $link.closest('.swiper-slide');
+                const $wrap = $link.closest('.common-tab');
+                const $btnWrap = $wrap.querySelector('.tab-btns');
+
+                const $slides = $btnWrap.querySelectorAll('.swiper-slide');
+                const $contents = $wrap.querySelectorAll('.tab-content');
+
+                const index = Array.from($slides).indexOf($slide);
+
+                $slides.forEach($el => $el.classList.remove('on'));
+                $slide.classList.add('on');
+
+                // 컨텐츠 변경되는 탭
+                if (!$wrap.classList.contains('change-cnt')) return;
+                $contents.forEach(($cnt, i) => {
+                    $cnt.style.display = (i === index) ? 'block' : 'none';
+                })
+            }
+
+            // --------------- FAVORTIE BTN ---------------
+            const favClickHandler = (e) => {
+                const $btn = e.target.closest('.fav-btn');
+                if (!$btn) return;
+
+                $btn.classList.toggle('on');
+            };
+
+            // ------------------------------------------
+            // --------------- EVENT INIT ---------------
+            // ------------------------------------------
+            initSwiper();
+            document.addEventListener('click', tabClickHandler);
+            document.addEventListener('click', favClickHandler);
+        });
+    </script>
+    <!-- // SCRIPT -->
+</body>
+</html>

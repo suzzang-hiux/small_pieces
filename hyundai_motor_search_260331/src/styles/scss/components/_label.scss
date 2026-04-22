@@ -1,0 +1,91 @@
+.label {
+    display: block;
+    width: fit-content;
+    padding: 5px 6px 4px;
+    border-radius: 4px;
+    @include font(11px, 500, 1);
+    &.red {
+        background-color: #FDECEC;
+        color: $cl-red;
+    }
+    &.red-bg {
+        background-color:  #EB4B4D;
+        color: $cl-white;
+    }
+    &.yellow {
+        background-color: #FDF6EB;
+        color: $cl-yellow;
+    }
+    &.blue {
+        background-color: #ECF2FC;
+        color: #0C5DD6;
+    }
+    &.gray {
+        background-color: #F0F0F0;
+        color: #414141;
+    }
+}
+
+.ai-label {
+    display: block;
+    width: fit-content;
+    position: relative;
+    border-radius: 999px;
+    padding: 3px 6px 3px 24px;
+    @include font(12px, 400, 18px);
+    &::before {
+        content: "";
+        width: 16px;
+        height: 16px;
+        @include ps-icon;
+        left: 3px;
+        @include bg-set;
+    }
+    &.good {
+        background-color: #FEF4F6;
+        color: $cl-red-light;
+        &::before {
+            background-image: url("../../images/icon/icon_ai_good.png");
+        }
+    }
+    &.bad {
+        background-color: #F7FAFE;
+        color: $cl-blue-light;
+        &::before {
+            background-image: url("../../images/icon/icon_ai_bad.png");
+        }
+    }
+}
+
+.gray-label {
+    display: block;
+    width: fit-content;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background-color: #F5F5F5;
+    @include font(12px, 500, 18px);
+    color: $cl-gr-3;
+    span {
+        position: relative;
+        font-weight: 500;
+        &::before {
+            display: inline-block;
+        }
+    }
+    &.up {
+        span {
+            color: $cl-red;
+            &::before {
+                content: "+";
+            }
+        }
+    }
+    &.down {
+        span {
+            color: $cl-blue;
+            &::before {
+                content: "-";
+            }
+        }
+    }
+}

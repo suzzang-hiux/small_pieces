@@ -1,0 +1,52 @@
+.input-container {
+    width: 100%;
+    position: relative;
+    @include flex(row, center, flex-start, 0);
+    .input-box {
+        width: 100%;
+        position: relative;
+        .btn-wrap {
+            width: fit-content;
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            right: 7px;
+            @include flex(row, center, flex-end, 12px);
+            .del-btn {
+                width: 24px;
+                height: 24px;
+                font-size: 0;
+                color: transparent;
+                @include bg-set;
+                background-image: url("../../images/icon/icon_input_del.png");
+                opacity: 0;
+                transition: opacity 0.3s;
+            }
+            .search-btn {
+                width: 24px;
+                height: 24px;
+                font-size: 0;
+                color: transparent;
+                @include bg-set;
+                background-image: url("../../images/icon/icon_search.png");
+            }
+        }
+    }
+}
+
+.common-input {
+    width: 100%;
+    height: 36px;
+    position: relative;
+    border-radius: 6px;
+    border: 1px solid $cl-border;
+    background-color: $cl-white;
+    padding-inline: 12px;
+    font-family: 'SpoqaHanSansNeo';
+    @include font(14px, 400, 21px);
+    color: $cl-gr-1;
+    outline: none;
+    &::placeholder {
+        color: $cl-gr-5;
+    }
+}

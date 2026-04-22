@@ -1,0 +1,79 @@
+.btn-wrap {
+    width: 100%;
+    position: relative;
+    @include flex(row, center, center, 0);
+    > button, > a {
+        flex: 1;
+        width: 100%;
+        position: relative;
+    }
+}
+
+.btn {
+    width: 100%;
+    height: 44px;
+    position: relative;
+    border-radius: 6px;
+    @include flex(row, center, center, 0);
+    @include font(14px, 500, 1);
+    text-align: center;
+    white-space: nowrap;
+    cursor: pointer;
+    border: 1px solid transparent;
+    will-change: background-color, border-color, color;
+    transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+    &.more {
+        background-color: #F3F4F6;
+        border-color: #F0F0F0;
+        span {
+            @include font(14px, 500, 1);
+            color: $cl-gr-3;
+            position: relative;
+            padding-right: 16px;
+            &::after {
+                content: "";
+                width: 12px;
+                height: 12px;
+                @include ps-icon-right;
+                @include bg-set;
+                background-image: url("../../images/icon/icon_more_btn.png");
+            }
+        }
+    }
+}
+
+.txt-btn {
+    display: block;
+    width: fit-content;
+    position: relative;
+    @include font(14px, 500, 1);
+    color: $cl-gr-1;
+    white-space: nowrap;
+    &.link {
+        @include font(12px, 400, 18px);
+        color: $cl-gr-4;
+        position: relative;
+        padding-right: 17px;
+        &::after {
+            content: "";
+            width: 12px;
+            height: 12px;
+            @include ps-icon-right;
+            top: 52%;
+            @include bg-set;
+            background-image: url("../../images/icon/icon_link_btn.png");
+        }
+    }
+}
+
+.fav-btn {
+    width: 20px;
+    height: 20px;
+    @include bg-set;
+    background-image: url("../../images/icon/icon_fav.png");
+    font-size: 0;
+    color: transparent;
+    &.on {
+        background-image: url("../../images/icon/icon_fav_on.png");
+    }
+}
